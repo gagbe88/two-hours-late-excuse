@@ -3,12 +3,12 @@
 
 from pathlib import Path
 
-MAX_WORDS = 25
+MAX_WORDS = 24
 MAX_CHARS = 180
 
 CANDIDATES = [
     {
-        "text": "Sorry, morning. I snoozed my alarm once and my phone decided that meant two hours. I am appealing the decision. In by eleven.",
+        "text": "Sorry, morning. I whispered five more minutes and my phone heard two hours. I am appealing the ruling. In by eleven.",
         "funny": 5,
         "relatable": 5,
         "original": 4,

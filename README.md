@@ -12,4 +12,4 @@ A tiny Python script that keeps six candidate texts for the boss after oversleep
 python3 main.py
 ```
 
-The script drops any candidate that breaks 25 words or 180 characters, then writes the best one to `/output/entry.txt`, falling back to `output/entry.txt` when the first path is not writable.
+The script drops any candidate that breaks the under 25 word limit or the 180 character limit, then writes the best one to `/output/entry.txt`, falling back to `output/entry.txt` when the first path is not writable.
